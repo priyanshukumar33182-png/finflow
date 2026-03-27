@@ -294,8 +294,10 @@
     .goal-header { flex-direction: column; align-items: flex-start; gap: 6px; }
   }
 
-  /* Show bottom nav only on mobile */
-  .bottom-nav { display: none; }
+  /* Hide bottom nav on desktop/tablet — shown only inside the 600px media query above */
+  @media (min-width: 601px) {
+    .bottom-nav { display: none; }
+  }
 </style>
 </head>
 <body>
